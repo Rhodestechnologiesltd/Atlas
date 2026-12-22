@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.3
+pillow-heif>=0.16
+opencv-python-headless>=4.9      # face-aware framing (YuNet, bundled in assets/cv) + AI look effects
+PyJWT[crypto]>=2.8               # verifies Firebase sign-in tokens when FIREBASE_PROJECT_ID is set

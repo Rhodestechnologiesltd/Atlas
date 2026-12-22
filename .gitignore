@@ -1,0 +1,23 @@
+# Secrets: never commit
+deploy/.env
+**/key.properties
+**/*.jks
+**/*.keystore
+**/*.p8
+**/*.p12
+
+# Studio runtime data (user uploads) and local Python
+backend/data/
+backend/.venv/
+**/__pycache__/
+.pytest_cache/
+
+# Flutter / IDE build output
+app/build/
+app/.dart_tool/
+app/.idea/
+app/ios/Pods/
+app/ios/Flutter/ephemeral/
+app/android/.gradle/
+app/android/local.properties
+.DS_Store

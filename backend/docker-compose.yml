@@ -1,0 +1,10 @@
+services:
+  reels:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      REELS_WORKERS: "1"
+      # REELS_API_KEY: "set-a-long-random-key"   # then build the app with --dart-define=REELS_KEY=...
+    volumes: ["reels-data:/data"]
+volumes:
+  reels-data:

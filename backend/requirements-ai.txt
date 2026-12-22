@@ -1,0 +1,3 @@
+# Optional: cleaner cut-outs for the offline AI looks (downloads a ~170 MB model on first use).
+# Not needed when REPLICATE_API_TOKEN is set (the real AI model does the work).
+rembg[cpu]>=2.0.60

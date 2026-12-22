@@ -1,0 +1,12 @@
+{$DOMAIN} {
+	encode zstd gzip
+	request_body {
+		max_size 1600MB
+	}
+	reverse_proxy studio:8000 {
+		transport http {
+			read_timeout 15m
+			write_timeout 15m
+		}
+	}
+}
